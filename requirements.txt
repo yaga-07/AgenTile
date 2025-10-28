@@ -1,0 +1,15 @@
+python-dotenv>=1.0.1
+python-magic>=0.4.27
+google-genai>=0.3.0
+vertexai>=1.72.0
+google-cloud-aiplatform>=1.72.0
+google-auth>=2.34.0
+PyPDF2>=3.0.1
+pandas>=2.2.2
+extract-msg>=0.48.6
+elasticsearch>=8.15.0
+pymongo>=4.8.0
+rich>=13.7.1
+# pandas to_markdown uses tabulate under the hood for pretty tables
+tabulate>=0.9.0
+
